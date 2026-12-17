@@ -1,7 +1,8 @@
 name: GoldRushChicken
-version: 0.1alpha
+version: ${project.version}
 author: Andreas Kutscheid
 main: org.flauschhaus.goldrushchicken.Plugin
+api-version: '1.21'
 commands:
   grc:
     description: Spawn hard-working Gold Rush Chicken

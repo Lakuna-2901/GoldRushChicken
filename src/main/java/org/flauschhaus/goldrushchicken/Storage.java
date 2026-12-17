@@ -4,7 +4,6 @@ import org.bukkit.Location;
 import org.bukkit.Material;
 import org.bukkit.World;
 import org.bukkit.configuration.file.FileConfiguration;
-import org.bukkit.craftbukkit.v1_12_R1.CraftWorld;
 import org.bukkit.inventory.ItemStack;
 
 import java.util.ArrayList;
@@ -143,7 +142,7 @@ class Storage
       counter += 1;
 
       World world = plugin.getServer ().getWorld (worldName);
-      return GoldRushChicken.spawn (toLocation (locList, world), toItemStack (invList), (CraftWorld) world);
+      return GoldRushChicken.spawn (toLocation (locList, world), toItemStack (invList), world);
     }
     catch (Exception e)
     {

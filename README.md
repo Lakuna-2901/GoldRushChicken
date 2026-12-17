@@ -37,3 +37,9 @@ command `/grc` spawns a gold rush chicken near the player
 command `/grd` spawns a skeletal digga (skeletal whither) near the player
 
 Add one seed to the chicken inventory and it will spawn a skeletal digga and follow him to collect digged ore.
+
+
+## Paper 1.21.1 port (0.1alpha-lakuna.1)
+
+Revival port of GoldRushChicken 0.1alpha to Paper 1.21.1 / Java 21 by Lakuna. Custom NMS entities/PathfinderGoals (1.12) reimplemented with vanilla Chicken/WitherSkeleton marked via PersistentDataContainer plus scheduler tasks and the Paper Pathfinder API; NMSUtils and the PathfinderGoal classes were removed. Seeds are WHEAT_SEEDS, pumpkin helmet is CARVED_PUMPKIN, ore scan radius is 16 (was 60) and includes deepslate ores. Console use of /grc and /grd now reports player-only instead of crashing. Chicken bag/storage config format kept.
+Original license text is kept in the repository and bundled into the jar. Not yet verified on a real client.
